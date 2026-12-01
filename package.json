@@ -26,7 +26,7 @@
   },
   "homepage": "https://azert-maker.github.io/lignelibre.github/",
   "optionalDependencies": {
-    "ws": "^8.22.1"
+    "ws": "^8.23.1"
   },
   "engines": {
     "node": ">=18"
